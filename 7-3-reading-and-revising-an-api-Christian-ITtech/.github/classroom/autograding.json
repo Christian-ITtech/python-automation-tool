@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "name": "Correct user returned when accessing an existing user via API",
+      "setup": "pip install -r requirements.txt",
+      "run": "pytest ./tests/access_row_existing_user.py::test_access_row_exising_user -p no:warnings",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 12.5
+    },
+    {
+      "name": "User access fails when when trying to access a non-existing user via API",
+      "setup": "pip install -r requirements.txt",
+      "run": "pytest ./tests/access_row_non_existing_user.py::test_access_row_non_existing_user -p no:warnings",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 12.5
+    },
+    {
+      "name": "Authentication level updates correctly for an existing user via API",
+      "setup": "pip install -r requirements.txt",
+      "run": "pytest ./tests/update_auth_existing_user.py::test_update_auth_existing_user -p no:warnings",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 12.5
+    },
+    {
+      "name": "Authentication update fails when updating authentication for a non-existing user",
+      "setup": "pip install -r requirements.txt",
+      "run": "pytest ./tests/update_auth_non_existing_user.py::test_update_auth_non_existing_user",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 12.5
+    }
+  ]
+}
